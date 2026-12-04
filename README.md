@@ -1,16 +1,15 @@
-## Hi there 👋
+### Open source
 
-<!--
-**yangchaoyue618/yangchaoyue618** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Contributing to security tooling in Go and Rust.
 
-Here are some ideas to get you started:
+**Fuzz testing** — targets for parsers that read bytes from outside the process, seeded from the fixtures each package's tests already build.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`y509` · `visado` · `opa-authzen-plugin` · `spiffe-compliance-checker`
+
+**Spec conformance** — where a tool's code and the RFC or draft it cites disagree.
+
+`whosent` · `mcp-opa-authz` · `clickhouse-java`
+
+**Coverage** — closing failure branches a table-driven test never reached.
+
+`spiffe-compliance-checker`
