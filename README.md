@@ -1,6 +1,6 @@
 ### Open source
 
-Contributing to security tooling in Go and Rust.
+Contributing to security tooling in Golang and Rust.
 
 **Fuzz testing** — targets for parsers that read bytes from outside the process, seeded from the fixtures each package's tests already build.
 
