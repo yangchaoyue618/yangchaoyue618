@@ -13,12 +13,12 @@ zero allocation in the hot loop, 7 MB in ~210 ms on Node 24.
 
 10 tests cover every documented rule; CI runs them on Node 18-24.
 
-### Writing
+### Recent debugging work
 
-Pop-quiz style debugging write-ups from real pull requests:
-
-- [A CSV header with three columns? It throws instead](https://github.com/yangchaoyue618/fastest-top-10-lines) — three reasonable assumptions about CSV that break a ClickHouse client (#3538)
-- [One trailing slash and reproducibility is gone](https://github.com/yangchaoyue618/fastest-top-10-lines) — why a prefix map matched nothing in tinygo (#6833)
+- ClickHouse CSV header parsers: three reasonable assumptions that break a
+  client ([PR #3538](https://github.com/ClickHouse/clickhouse-java/pull/3538))
+- tinygo reproducible builds: one trailing slash and a prefix map matched
+  nothing ([PR #6833](https://github.com/tinygo-org/tinygo/pull/6833))
 
 ### Open source
 
